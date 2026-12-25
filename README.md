@@ -1,3 +1,5 @@
+<img src="pictures/icon.png" width="112" alt="ProCam icon">
+
 # ProCam
 
 A video camera for Android with manual controls.
